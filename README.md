@@ -1,4 +1,4 @@
-# session-title-all-prompts-llm
+# session-title-all-prompts-llm (全消息会话标题) — DSH Plugin
 
 English | [中文](README.zh.md)
 
